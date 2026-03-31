@@ -1,0 +1,133 @@
+/* ===== Body ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff4f7;
+}
+
+
+/* ===== Navbar ===== */
+.navbar {
+  background: #ff8fab;
+  padding: 15px;
+  text-align: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.active {
+  border-bottom: 2px solid white;
+}
+
+
+/* ===== Section ===== */
+.section {
+  padding: 40px;
+  text-align: center;
+}
+
+.contact-bg {
+  background: #ffd6e0;
+}
+
+
+/* ===== Form ===== */
+.contact-form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.contact-form button {
+  padding: 10px;
+  background: #ff8fab;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #ff6b95;
+}
+
+
+/* ===== Table ===== */
+.table-title {
+  margin-top: 50px;
+}
+
+.table-container {
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+table {
+  margin: auto;
+  border-collapse: collapse;
+  width: 90%;
+  max-width: 800px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+th {
+  background: #ff8fab;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 12px;
+}
+
+tr:nth-child(even) {
+  background: #fff0f5;
+}
+
+tr:hover {
+  background: #ffe4ec;
+  transition: 0.3s;
+}
+
+td a {
+  color: #ff4d79;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+td a:hover {
+  text-decoration: underline;
+}
+
+
+/* ===== Footer ===== */
+.footer {
+  background: #ff8fab;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
